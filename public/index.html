@@ -1,204 +1,161 @@
-<!DOCTYPE html><html lang="fa" dir="rtl"><head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="google-site-verification" content="AX3zqZevuAg9_hl4IdSGTKnTl8qn6fTPy_yTEEoG228"><meta name="theme-color" content="#080b12"><title>Iranian Servers | مرجع سرورهای بازی</title><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css">
-</head><body><header><div class="logo">
-    <span>IRANIAN</span> SERVERS
+<!DOCTYPE html>  <html lang="fa" dir="rtl">  
+<head>  
+<meta charset="UTF-8">  
+<meta name="viewport" content="width=device-width, initial-scale=1.0">  
+<meta name="google-site-verification" content="AX3zqZevuAg9_hl4IdSGTKnTl8qn6fTPy_yTEEoG228" />  
+<title>Iranian Servers | مرجع سرورهای بازی</title>  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet">  <link rel="stylesheet" href="style.css">  
+</head>  <body>  <header>  
+    <div class="logo">  
+        <span>IRANIAN</span> SERVERS  
+    </div>  <nav>  
+    <a href="#">خانه</a>  
+    <a href="#games">بازی‌ها</a>  
+    <a href="#servers">سرورها</a>  
+    <a href="#pricing">تبلیغات</a>  
+</nav>  
+
+<div class="actions">  
+    <button onclick="changeLanguage()">EN</button>  
+    <a href="#login" class="login">ورود</a>  
+    <a href="#submit" class="add">+ ثبت سرور</a>  
 </div>
 
-<nav>
-    <a href="#">خانه</a>
-    <a href="#games">بازی‌ها</a>
-    <a href="#servers">سرورها</a>
-    <a href="#pricing">تبلیغات</a>
-</nav>
+</header>  <section class="hero">  <div class="hero-content">  
 
-<div class="actions">
-    <button onclick="changeLanguage()">EN</button>
-    <a href="#login" class="login">ورود</a>
-    <a href="#submit" class="add">+ ثبت سرور</a>
+    <span class="badge">🎮 دنیای سرورهای گیمینگ ایران</span>  
+
+    <h1>  
+        سرور بعدی‌ات را  
+        <span>پیدا کن!</span>  
+    </h1>  
+
+    <p>  
+        بهترین سرورهای بازی ایرانی را پیدا کن،  
+        دوستان جدید بساز و وارد دنیای بازی شو.  
+    </p>  
+
+    <a href="#servers" class="main-btn">  
+        کشف سرورها ←  
+    </a>  
+
+    <div class="stats">  
+        <div>  
+            <h2>240+</h2>  
+            <p>سرور ثبت‌شده</p>  
+        </div>  
+
+        <div>  
+            <h2>18K+</h2>  
+            <p>گیمر فعال</p>  
+        </div>  
+
+        <div>  
+            <h2>12+</h2>  
+            <p>بازی مختلف</p>  
+        </div>  
+    </div>  
+
+</div>  
+
+<div class="hero-art">  
+    <div class="circle"></div>  
+    <div class="game-logo">IS</div>  
+    <div class="floating-card">  
+        <span class="online"></span>  
+        سرورها آنلاین هستند  
+    </div>  
 </div>
 
-</header><section class="hero"><div class="hero-content">
+</section>  <section id="games" class="section">  <h2>دسته‌بندی <span>بازی‌ها</span></h2>  
 
-    <span class="badge">🎮 دنیای سرورهای گیمینگ ایران</span>
+<div class="games">  
 
-    <h1>
-        سرور بعدی‌ات را
-        <span>پیدا کن!</span>
-    </h1>
+    <div class="game" onclick="filterGame('Minecraft')">  
+        ⛏️  
+        <h3>Minecraft</h3>  
+    </div>  
 
-    <p>
-        بهترین سرورهای بازی ایرانی را پیدا کن،
-        دوستان جدید بساز و وارد دنیای بازی شو.
-    </p>
+    <div class="game" onclick="filterGame('GTA V')">  
+        🚗  
+        <h3>GTA V</h3>  
+    </div>  
 
-    <a href="#servers" class="main-btn">
-        کشف سرورها ←
-    </a>
+    <div class="game" onclick="filterGame('Counter-Strike')">  
+        🎯  
+        <h3>Counter-Strike</h3>  
+    </div>  
 
-    <div class="stats">
+    <div class="game" onclick="filterGame('Rust')">  
+        🪓  
+        <h3>Rust</h3>  
+    </div>  
 
-        <div>
-            <h2>240+</h2>
-            <p>سرور ثبت‌شده</p>
-        </div>
+    <div class="game" onclick="filterGame('Terraria')">  
+        🌳  
+        <h3>Terraria</h3>  
+    </div>  
 
-        <div>
-            <h2>18K+</h2>
-            <p>گیمر فعال</p>
-        </div>
-
-        <div>
-            <h2>12+</h2>
-            <p>بازی مختلف</p>
-        </div>
-
-    </div>
-
-</div>
-
-<div class="hero-art">
-    <div class="circle"></div>
-    <div class="game-logo">IS</div>
-
-    <div class="floating-card">
-        <span class="online"></span>
-        سرورها آنلاین هستند
-    </div>
-</div>
-
-</section><section id="games" class="section"><h2>دسته‌بندی <span>بازی‌ها</span></h2>
-
-<div class="games">
-
-    <div class="game" onclick="filterGame('Minecraft')">
-        ⛏️
-        <h3>Minecraft</h3>
-    </div>
-
-    <div class="game" onclick="filterGame('GTA V')">
-        🚗
-        <h3>GTA V</h3>
-    </div>
-
-    <div class="game" onclick="filterGame('Counter-Strike')">
-        🎯
-        <h3>Counter-Strike</h3>
-    </div>
-
-    <div class="game" onclick="filterGame('Rust')">
-        🪓
-        <h3>Rust</h3>
-    </div>
-
-    <div class="game" onclick="filterGame('Terraria')">
-        🌳
-        <h3>Terraria</h3>
-    </div>
-
-    <div class="game" onclick="filterGame('all')">
-        🎮
-        <h3>همه بازی‌ها</h3>
-    </div>
+    <div class="game" onclick="filterGame('all')">  
+        🎮  
+        <h3>همه بازی‌ها</h3>  
+    </div>  
 
 </div>
 
-</section><section id="servers" class="section"><h2>سرورهای <span>محبوب</span></h2>
+</section>  <section id="servers" class="section">  <h2>سرورهای <span>محبوب</span></h2>  
 
-<input
-    type="text"
-    id="search"
-    placeholder="جست‌وجوی سرور..."
-    autocomplete="off"
-    oninput="renderServers()"
->
+<input  
+    type="text"  
+    id="search"  
+    placeholder="جست‌وجوی سرور..."  
+    oninput="renderServers()"  
+>  
 
 <div id="serverList" class="server-list"></div>
 
-</section><section id="pricing" class="section"><h2>پلن‌های <span>تبلیغاتی</span></h2>
+</section>  <section id="pricing" class="section">  <h2>پلن‌های <span>تبلیغاتی</span></h2>  
 
-<div class="plans">
+<div class="plans">  
 
-    <div class="plan">
+    <div class="plan">  
+        <h3>رایگان</h3>  
+        <h2>۰ تومان</h2>  
+        <p>ثبت سرور معمولی</p>  
+        <p>صفحه اختصاصی سرور</p>  
+        <button>رایگان</button>  
+    </div>  
 
-        <h3>رایگان</h3>
-        <h2>۰ تومان</h2>
+    <div class="plan featured">  
+        <h3>طلایی ⭐</h3>  
+        <h2>۲۹۰ هزار تومان</h2>  
+        <p>نمایش ویژه</p>  
+        <p>اولویت نمایش</p>  
+        <p>نشان طلایی</p>  
+        <button>انتخاب پلن</button>  
+    </div>  
 
-        <p>ثبت سرور معمولی</p>
-        <p>صفحه اختصاصی سرور</p>
+    <div class="plan">  
+        <h3>الماس 💎</h3>  
+        <h2>۵۹۰ هزار تومان</h2>  
+        <p>نمایش صفحه اول</p>  
+        <p>تبلیغات ویژه</p>  
+        <p>آمار بازدید</p>  
+        <button>انتخاب پلن</button>  
+    </div>  
 
-        <button>رایگان</button>
+</div>  
 
-    </div>
+<p class="notice">قیمت‌ها نمونه هستند و پرداخت واقعی هنوز فعال نیست.</p>
 
-    <div class="plan featured">
+</section>  <section id="submit" class="submit">  <h2>صاحب سرور هستی؟</h2>  
 
-        <h3>طلایی ⭐</h3>
-        <h2>۲۹۰ هزار تومان</h2>
-
-        <p>نمایش ویژه</p>
-        <p>اولویت نمایش</p>
-        <p>نشان طلایی</p>
-
-        <button>انتخاب پلن</button>
-
-    </div>
-
-    <div class="plan">
-
-        <h3>الماس 💎</h3>
-        <h2>۵۹۰ هزار تومان</h2>
-
-        <p>نمایش صفحه اول</p>
-        <p>تبلیغات ویژه</p>
-        <p>آمار بازدید</p>
-
-        <button>انتخاب پلن</button>
-
-    </div>
-
-</div>
-
-<p class="notice">
-    قیمت‌ها نمونه هستند و پرداخت واقعی هنوز فعال نیست.
-</p>
-
-</section><section id="submit" class="submit"><h2>صاحب سرور هستی؟</h2>
-
-<p>سرورت را به هزاران گیمر ایرانی معرفی کن!</p>
+<p>سرورت را به هزاران گیمر ایرانی معرفی کن!</p>  
 
 <a href="#login">به‌زودی ثبت سرور فعال می‌شود</a>
 
-</section><footer><h2>IRANIAN SERVERS</h2>
-
-<p>ساخته‌شده برای جامعه گیمرهای ایرانی ❤️</p>
-
-<p>© 2026 Iranian Servers</p>
-
-</footer><!-- Mobile Bottom Navigation --><nav class="mobile-nav" aria-label="منوی موبایل"><a href="#login">
-    <span>👤</span>
-    <small>پروفایل</small>
-</a>
-
-<a href="#my-servers">
-    <span>🖥️</span>
-    <small>سرورهای من</small>
-</a>
-
-<a href="#shop">
-    <span>🛒</span>
-    <small>شاپ مارکت</small>
-</a>
-
-<a href="#pricing">
-    <span>👑</span>
-    <small>اشتراک VIP</small>
-</a>
-
-<a href="#servers" class="active">
-    <span>🎮</span>
-    <small>سرورها</small>
-</a>
-
-</nav><script src="app.js"></script></body>
+</section>  <footer>  
+    <h2>IRANIAN SERVERS</h2>  
+    <p>ساخته‌شده برای جامعه گیمرهای ایرانی ❤️</p>  
+    <p>© 2026 Iranian Servers</p>  
+</footer>  <script src="app.js"></script>  </body>  
 </html>
