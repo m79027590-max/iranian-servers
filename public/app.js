@@ -2,7 +2,7 @@ const servers = [
     {
         name: "PersiaCraft",
         game: "Minecraft",
-        ip: "play.persi acraft.ir",
+        ip: "play.persiacraft.ir",
         mode: "Survival",
         players: 428
     },
