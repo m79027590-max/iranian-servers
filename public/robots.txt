@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://iranian-servers.onrender.com/sitemap.xml
