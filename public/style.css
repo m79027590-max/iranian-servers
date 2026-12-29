@@ -316,8 +316,8 @@ nav a:hover {
 }
 
 .featured {
-    border-color: #b7ff3c;
-    box-shadow: 0 0 35px #b7ff3c15;
+    border-color: #263348;
+    box-shadow: none;
 }
 
 .notice {
